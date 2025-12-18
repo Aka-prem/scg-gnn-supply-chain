@@ -1,0 +1,93 @@
+📁 raw
+
+├── 📁 homogeneous
+
+│   ├── 📁 Edges
+
+│   │   ├── 📁 EdgesIndex
+
+│   │   │       ├── 📄 Edges (Plant).csv 
+
+│   │   │       ├── 📄 Edges (Product Group).csv 
+
+│   │   │       ├── 📄 Edges (Product Sub-Group).csv
+
+│   │   │       └── 📄 Edges (Storage Location).csv
+
+│   │    |
+
+│   │   └── 📄 Edges (Plant).csv
+
+│   │   └── 📄 Edges (Product Group).csv 
+
+│   │   └── 📄 Edges (Product Sub-Group).csv 
+
+│   │   └── 📄 Edges (Storage Location).csv
+
+│   └── 📁 Nodes
+
+│    |   ├── 📄 Nodes (Product Group and...).csv 
+
+│    |   ├── 📄 Nodes.csv 
+
+│    |   ├── 📄 Nodes Type (Plant & Storage).csv 
+
+│    |   ├── 📄 NodesIndex.csv 
+
+│    |   └── 📄 README (Markdown Source File)
+
+│   ├── 📁 Temporal Data
+
+│             ├── 📁 Unit
+
+│             │   ├── 📄 Delivery to Distributor.csv 
+
+│             │   ├── 📄 Factory Issue.csv 
+
+│             │   ├── 📄 Production.csv 
+
+│             │   └── 📄 Sales Order.csv 
+
+│             └── 📁 Weight
+
+│                       ├── 📄 Delivery to Distributor.csv 
+
+│                       ├── 📄 Factory Issue.csv
+
+│                       ├── 📄 Production.csv
+
+│                       └── 📄 Sales Order.csv
+
+└── 📁 heterogeneous
+
+          ├── 📁 Temporal Data
+
+          │   ├── 📁 Unit
+
+          │   │   ├── 📄 Delivery to Distributor.csv 
+
+          │   │   ├── 📄 Factory Issue.csv
+
+          │   │   ├── 📄 Production.csv
+
+          │   │   └── 📄 Sales Order.csv
+
+          │   └── 📁 Weight
+
+          │       ├── 📄 Delivery to Distributor.csv
+
+          │       ├── 📄 Factory Issue.csv
+
+          │       ├── 📄 Production.csv 
+
+          │       └── 📄 Sales Order.csv
+
+          └── 📁 Nodes and Edges
+
+          ├── 📄 Nodes and Edges (Plant & Sto...).csv 
+
+          └── 📄 Nodes and Edges (Product Grou...).csv 
+
+
+
+
